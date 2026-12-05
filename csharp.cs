@@ -8,6 +8,7 @@ public class Program
         Console.WriteLine("GitHub CI/CD Test Started!");
 
         int result = AddNumbers(10, 20);
+        int i = 0;
 
         Console.WriteLine($"Addition Result: {result}");
 
