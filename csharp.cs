@@ -1,6 +1,4 @@
-// adding the comment to run the ci pipeline
-// check code for linting now it will start for looking unused variables
-// testing again
+// just testing again with .net version installation
 namespace GitHubCICDDemo;
 
 public class Program
