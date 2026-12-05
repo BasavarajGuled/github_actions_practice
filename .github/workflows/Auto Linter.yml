@@ -18,3 +18,6 @@ jobs:
         # this step install linting tool
       - name: install linter for dotnet core web api
         run: dotnet tool install csharpier --global
+        # this step runs the tool to check coding standerdization
+      - name: Run CSharpier
+        run: csharpier check .
