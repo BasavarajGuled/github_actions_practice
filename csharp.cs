@@ -1,5 +1,6 @@
 // adding the comment to run the ci pipeline
-// check code for linting
+// check code for linting now it will start for looking unused variables
+
 namespace GitHubCICDDemo;
 
 public class Program
