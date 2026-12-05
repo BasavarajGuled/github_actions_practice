@@ -1,4 +1,5 @@
 // adding the comment to run the ci pipeline
+// check code for linting
 namespace GitHubCICDDemo;
 
 public class Program
