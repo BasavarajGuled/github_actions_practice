@@ -1,5 +1,5 @@
 // just testing again with .net version installation
-// running the build
+// running the build ds
 namespace GitHubCICDDemo;
 
 public class Program
