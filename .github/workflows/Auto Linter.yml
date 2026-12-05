@@ -17,10 +17,12 @@ jobs:
         # run: echo " here we need to clone the checkout the project" 
         uses: actions/checkout@v7
         # this step install dot net version tool
-      - name: Setup .NET SDK
-        uses: actions/setup-dotnet@v4
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v1
         with:
-          dotnet-version: '8.0.x'
-        # this step run the build
-      - name: Run the dot net build
-        run: dotnet build
+          dotnet-version: "6.0.x"
+        # this step runs the code linter
+      - name: Run linters
+        uses: wearerequired/lint-action@v3
+        with:
+          dotnet_format: true
