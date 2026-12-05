@@ -2,6 +2,7 @@
 # Goal - whenerver someone changes the code
 # linting is to check for syntax, formating, unused variables, vulnerabilities
 # you can enable in the you project file by adding '<AnalysisLevel>latest</AnalysisLevel>'
+
 name: dotnet linter
 on:
   push: 
