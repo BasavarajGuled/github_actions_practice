@@ -1,0 +1,47 @@
+# workflow 
+# should have name
+name: Hello_workflow
+# on tells when the workflow runs
+on: 
+  workflow_dispatch: 
+# jobs
+# should be inside the workflow and it should have name, also it should have operating system OS
+# jobs tell what workflow should do, there can be one or more jobs, it is an object
+jobs:
+  # code is job name which should need to be runs on OS, 
+  code:
+    # runs-on creates ephermal container (which automatically deletes when job completes) with OS (you can define any OS like window, mac, linux)
+    runs-on: ubuntu-latest
+    # steps
+    # should be inside the job
+    steps:
+      - name: clone the code
+        # run will have the command
+        run: echo "cloning the code"
+        # actions
+        # should be inside the steps
+  # this is second job
+  build:
+    # needs creates the dependency on the jobs
+    needs: code
+    runs-on: ubuntu-latest
+    steps:
+      - name: buiding the code using docker
+        run: echo "building using docker"
+
+  # this is third job
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: testing the code
+        run: echo "testing the code part"
+
+  # this is fourth job
+  deploy:
+    needs: [build, test]
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy to production
+        run: echo "deploy to production"
+    
