@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v7
         # this step install linting tool
       - name: Install Roslyn analyzers
-        run: dotnet add package Microsoft.CodeAnalysis.NetAnalyzers --global
+        run: dotnet add package Microsoft.CodeAnalysis.NetAnalyzers
 
       - name: Run Roslyn analysis
         run: dotnet build -warnaserror
